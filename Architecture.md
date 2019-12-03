@@ -1,0 +1,1 @@
+Quick description about the relationship between the different applications and their classes.
